@@ -1,0 +1,241 @@
+id,texto,area
+1,"No puedo ingresar al intranet institucional, dice contraseña incorrecta",Accesos y Cuentas
+2,Mi cuenta de correo estudiantil está bloqueada tras varios intentos fallidos,Accesos y Cuentas
+3,Solicito restablecimiento de clave para el aula virtual Moodle,Accesos y Cuentas
+4,No tengo permisos para acceder a la carpeta compartida de coordinación,Accesos y Cuentas
+5,Error de autenticación en el sistema de matrículas con mi usuario,Accesos y Cuentas
+6,Necesito activar mi usuario nuevo en el portal del instituto,Accesos y Cuentas
+7,Olvidé mi contraseña del sistema académico y no me llega el correo de recuperación,Accesos y Cuentas
+8,Mi usuario aparece deshabilitado al intentar iniciar sesión en la PC del laboratorio,Accesos y Cuentas
+9,Solicito creación de cuenta institucional para docente recién incorporado,Accesos y Cuentas
+10,No puedo entrar a Microsoft Teams con mi correo institucional,Accesos y Cuentas
+11,El sistema dice credenciales inválidas aunque escribo bien mi usuario y clave,Accesos y Cuentas
+12,Requiero cambio de rol en el sistema de biblioteca para gestionar préstamos,Accesos y Cuentas
+13,Mi cuenta de red expiró y necesito renovar la contraseña de dominio,Accesos y Cuentas
+14,No tengo acceso al módulo de registro de notas del ciclo actual,Accesos y Cuentas
+15,Bloqueo de cuenta por seguridad al ingresar desde otro navegador,Accesos y Cuentas
+16,Solicito permisos de lectura y escritura en el repositorio de documentos,Accesos y Cuentas
+17,Error 403 acceso denegado al intentar abrir el panel administrativo,Accesos y Cuentas
+18,No puedo iniciar sesión en la plataforma virtual con mi código de estudiante,Accesos y Cuentas
+19,Necesito desbloquear mi usuario del sistema de mesa de ayuda,Accesos y Cuentas
+20,Mi correo institucional no permite iniciar sesión en el portal de trámites,Accesos y Cuentas
+21,Solicito asignación de perfil de técnico para atender tickets de soporte,Accesos y Cuentas
+22,El token de verificación en dos pasos no me deja acceder a mi cuenta,Accesos y Cuentas
+23,No reconozco mi usuario de acceso a las computadoras del taller,Accesos y Cuentas
+24,Error de sesión expirada constantemente al entrar al intranet,Accesos y Cuentas
+25,Pido restablecer la contraseña de mi cuenta de correo @iestp.edu.pe,Accesos y Cuentas
+26,No tengo privilegios suficientes para descargar las actas del sistema,Accesos y Cuentas
+27,Mi cuenta fue suspendida por inactividad y necesito reactivarla,Accesos y Cuentas
+28,Problemas de inicio de sesión en el portal de estudiantes,Accesos y Cuentas
+29,Solicito alta de usuario para nuevo practicante administrativo,Accesos y Cuentas
+30,No puedo acceder al servidor de archivos con mis credenciales actuales,Accesos y Cuentas
+31,La clave temporal que me enviaron no funciona para cambiar contraseña,Accesos y Cuentas
+32,Necesito habilitar el acceso remoto a mi cuenta institucional,Accesos y Cuentas
+33,Error al validar identidad en el sistema de gestión documental,Accesos y Cuentas
+34,Mi usuario no figura en la lista de docentes autorizados del aula virtual,Accesos y Cuentas
+35,Solicito revocar permisos de un ex practicante en el sistema interno,Accesos y Cuentas
+36,No puedo abrir mi bandeja de correo institucional por error de cuenta,Accesos y Cuentas
+37,El sistema solicita cambio de contraseña obligatorio pero arroja error,Accesos y Cuentas
+38,Requiero acceso al sistema de inventario para el área de almacén,Accesos y Cuentas
+39,Mi cuenta de estudiante no está vinculada al semestre vigente,Accesos y Cuentas
+40,No logro autenticarme en el portal de servicios digitales,Accesos y Cuentas
+41,Solicito desbloqueo de usuario en el sistema contable de tesorería,Accesos y Cuentas
+42,Error de permisos al intentar subir archivos al aula virtual,Accesos y Cuentas
+43,Necesito recuperar el acceso a mi cuenta institucional bloqueada,Accesos y Cuentas
+44,No tengo autorización para ver los reportes del módulo académico,Accesos y Cuentas
+45,Mi usuario y contraseña de laboratorio no funcionan en ninguna máquina,Accesos y Cuentas
+46,Solicito creación de credenciales para el personal de secretaría,Accesos y Cuentas
+47,El portal institucional rechaza mi contraseña recién actualizada,Accesos y Cuentas
+48,No puedo entrar a la plataforma de evaluación docente,Accesos y Cuentas
+49,Requiero actualización de datos y correo en mi perfil de usuario,Accesos y Cuentas
+50,Cuenta bloqueada tras ingresar clave incorrecta tres veces,Accesos y Cuentas
+51,Solicito acceso al módulo de reportes de asistencia,Accesos y Cuentas
+52,Error de autenticación LDAP al iniciar sesión en el sistema,Accesos y Cuentas
+53,No tengo cuenta activa para ingresar al sistema de biblioteca,Accesos y Cuentas
+54,Necesito restablecer el PIN de acceso al portal estudiantil,Accesos y Cuentas
+55,Mi usuario aparece sin rol asignado dentro de la aplicación,Accesos y Cuentas
+56,Problemas para validar mi cuenta institucional en Office 365,Accesos y Cuentas
+57,Solicito habilitación de credenciales para el laboratorio de redes,Accesos y Cuentas
+58,No puedo acceder a mi perfil porque dice usuario no registrado,Accesos y Cuentas
+59,Error de acceso no autorizado al entrar a la sección de pagos,Accesos y Cuentas
+60,Necesito cambiar mi contraseña de correo y plataforma académica,Accesos y Cuentas
+61,La computadora del laboratorio 3 no enciende y emite un pitido continuo,Hardware y Equipos
+62,El monitor de mi escritorio parpadea y se apaga solo cada rato,Hardware y Equipos
+63,La impresora láser de secretaría tiene atasco de papel y no imprime,Hardware y Equipos
+64,El teclado y el mouse USB dejaron de responder en la PC 12,Hardware y Equipos
+65,El proyector multimedia del aula 204 no da imagen por el cable HDMI,Hardware y Equipos
+66,La batería de la laptop institucional no carga conectada a la corriente,Hardware y Equipos
+67,El CPU hace un ruido muy fuerte en el ventilador y se recalienta,Hardware y Equipos
+68,La pantalla del monitor se ve con rayas verticales de colores,Hardware y Equipos
+69,No funciona el puerto USB frontal de la computadora de recepción,Hardware y Equipos
+70,La impresora multifuncional marca error de tóner agotado y bloquea impresión,Hardware y Equipos
+71,El escáner de mesa de partes no detecta las hojas al digitalizar,Hardware y Equipos
+72,La laptop se apaga bruscamente por falla en el cargador de energía,Hardware y Equipos
+73,El botón de encendido del gabinete está hundido y no hace contacto,Hardware y Equipos
+74,El proyector del auditorio tiene la lámpara quemada y se ve muy oscuro,Hardware y Equipos
+75,Uno de los parlantes de la sala de cómputo emite zumbido y no suena,Hardware y Equipos
+76,El disco duro de la PC 08 hace clics extraños y no arranca el equipo,Hardware y Equipos
+77,La cámara web de la sala de videoconferencias no enciende,Hardware y Equipos
+78,El mouse óptico tiene el clic izquierdo dañado y no selecciona,Hardware y Equipos
+79,La fuente de poder de la computadora huele a quemado y no prende,Hardware y Equipos
+80,El monitor no recibe señal de video aunque el CPU está encendido,Hardware y Equipos
+81,Necesito reemplazo de teclado porque varias teclas están trabadas,Hardware y Equipos
+82,La impresora de tickets imprime hojas en blanco sin tinta,Hardware y Equipos
+83,El cable VGA del proyector está roto y la imagen se ve amarilla,Hardware y Equipos
+84,La memoria RAM parece suelta porque la máquina pita al prender,Hardware y Equipos
+85,El estabilizador de voltaje de la oficina se apaga y corta la corriente,Hardware y Equipos
+86,La pantalla táctil del tótem informativo no responde al tacto,Hardware y Equipos
+87,El lector de códigos de barras de biblioteca dejó de escanear,Hardware y Equipos
+88,La laptop tiene la bisagra rota y la pantalla no se sostiene,Hardware y Equipos
+89,El micrófono de solapa del auditorio tiene falso contacto en el conector,Hardware y Equipos
+90,La computadora se reinicia sola por sobrecalentamiento del procesador,Hardware y Equipos
+91,Falla física en la bandeja de entrada de papel de la impresora HP,Hardware y Equipos
+92,El UPS del servidor de aula emite alarma sonora de batería baja,Hardware y Equipos
+93,La tarjeta madre de la PC 04 no reconoce ningún dispositivo USB,Hardware y Equipos
+94,El ventilador de la fuente de alimentación está obstruido y no gira,Hardware y Equipos
+95,Solicito revisión física de impresora matricial que atasca formularios,Hardware y Equipos
+96,El monitor LCD tiene píxeles muertos y manchas negras en la esquina,Hardware y Equipos
+97,La laptop institucional no detecta el disco sólido interno al encender,Hardware y Equipos
+98,El puntero láser y pasador de diapositivas del docente no enciende,Hardware y Equipos
+99,La unidad lectora de DVD de la computadora no abre la bandeja,Hardware y Equipos
+100,El cargador de la notebook está pelado y hace falso contacto,Hardware y Equipos
+101,La computadora del puesto 15 no da video en ninguno de los monitores,Hardware y Equipos
+102,Se requiere mantenimiento preventivo y limpieza interna de CPU polvoriento,Hardware y Equipos
+103,La impresora Epson arroja error general con todas las luces parpadeando,Hardware y Equipos
+104,El touchpad de la laptop dejó de funcionar tras un golpe,Hardware y Equipos
+105,El cable de poder del monitor está dañado y se desconecta solo,Hardware y Equipos
+106,No funciona la salida de audio jack de auriculares en la PC 19,Hardware y Equipos
+107,El equipo de cómputo se congela en la pantalla negra del BIOS al prender,Hardware y Equipos
+108,Solicito cambio de mouse y alfombrilla dañados en secretaría académica,Hardware y Equipos
+109,El proyector se apaga automáticamente a los diez minutos por temperatura,Hardware y Equipos
+110,La impresora red no jala las hojas desde la bandeja principal,Hardware y Equipos
+111,El gabinete metálico de la computadora pasa corriente al tocarlo,Hardware y Equipos
+112,La pantalla de la laptop parpadea al mover la tapa,Hardware y Equipos
+113,Falla en el puerto HDMI de la tarjeta gráfica del equipo de diseño,Hardware y Equipos
+114,El escáner de documentos tiene el rodillo desgastado y no avanza,Hardware y Equipos
+115,La PC 22 enciende las luces pero no muestra nada en el monitor,Hardware y Equipos
+116,Se rompió la pata de soporte del teclado en el laboratorio,Hardware y Equipos
+117,El disco externo institucional no gira al conectarlo a la computadora,Hardware y Equipos
+118,La impresora térmica emite pitidos de error de cabezal abierto,Hardware y Equipos
+119,Necesito revisión de hardware porque la PC tarda demasiado en arrancar BIOS,Hardware y Equipos
+120,El monitor se queda en modo ahorro de energía y no despierta,Hardware y Equipos
+121,"No tengo internet en mi laptop, el wifi no conecta desde la mañana",Redes y Conectividad
+122,"No puedo conectarme a la red de la oficina, aparece sin acceso a internet",Redes y Conectividad
+123,El cable de red del puesto 5 marca red no identificada en Windows,Redes y Conectividad
+124,La conexión Wi-Fi se cae cada cinco minutos en el pabellón B,Redes y Conectividad
+125,No hay salida a internet en todo el laboratorio de cómputo 1,Redes y Conectividad
+126,Error de DNS al intentar navegar desde la red cableada del instituto,Redes y Conectividad
+127,La señal inalámbrica Wi-Fi no llega al aula 302 del tercer piso,Redes y Conectividad
+128,El punto de red de la pared tiene el conector RJ45 suelto sin enlace,Redes y Conectividad
+129,La navegación por internet está extremadamente lenta en administración,Redes y Conectividad
+130,El switch del laboratorio 2 tiene las luces apagadas y no da red,Redes y Conectividad
+131,No puedo conectarme a la VPN institucional desde mi domicilio,Redes y Conectividad
+132,Conflicto de dirección IP en la red local de la oficina de logística,Redes y Conectividad
+133,El router Wi-Fi del pasillo principal se reinicia constantemente,Redes y Conectividad
+134,No hay conectividad entre las computadoras de la red interna LAN,Redes y Conectividad
+135,El cable UTP del escritorio está trozado y no hay enlace Ethernet,Redes y Conectividad
+136,La red Wi-Fi institucional pide clave nuevamente y no valida conexión,Redes y Conectividad
+137,Paquetes perdidos y latencia alta al hacer ping al servidor local,Redes y Conectividad
+138,No puedo imprimir en la impresora compartida por red desde mi PC,Redes y Conectividad
+139,El punto de acceso inalámbrico del auditorio no emite señal SSID,Redes y Conectividad
+140,Sin conexión de red en el área de caja y tesorería desde temprano,Redes y Conectividad
+141,El adaptador Ethernet marca cable de red desconectado aunque está puesto,Redes y Conectividad
+142,No cargan las páginas web por falla en el servidor proxy o DNS,Redes y Conectividad
+143,Se cayó el enlace de internet de fibra óptica en todo el edificio,Redes y Conectividad
+144,La velocidad de descarga en el laboratorio de redes es inferior a 1 Mbps,Redes y Conectividad
+145,No tengo acceso a los recursos compartidos de la red local,Redes y Conectividad
+146,El puerto de red del escritorio 9 no asigna dirección IP por DHCP,Redes y Conectividad
+147,Desconexiones intermitentes de Wi-Fi durante las clases virtuales,Redes y Conectividad
+148,Solicito habilitación de punto de red activo para nueva estación,Redes y Conectividad
+149,La red local bloquea el acceso a plataformas educativas externas,Redes y Conectividad
+150,Error de puerta de enlace predeterminada no disponible en la PC,Redes y Conectividad
+151,No hay comunicación de red con el servidor de base de datos,Redes y Conectividad
+152,El repetidor Wi-Fi del segundo pabellón perdió configuración de red,Redes y Conectividad
+153,Necesito cable de red patch cord nuevo porque el actual no hace clic,Redes y Conectividad
+154,La interfaz de red inalámbrica se desconecta al abrir videollamadas,Redes y Conectividad
+155,No puedo acceder a carpetas en red por error de ruta no encontrada,Redes y Conectividad
+156,El enlace entre el switch principal y el laboratorio 4 está caído,Redes y Conectividad
+157,Problemas de conectividad DHCP en toda la sala de docentes,Redes y Conectividad
+158,La red cableada funciona pero el Wi-Fi institucional no da acceso,Redes y Conectividad
+159,Falla en la tarjeta de red Ethernet que no negocia velocidad gigabit,Redes y Conectividad
+160,No logro conectar mi dispositivo móvil a la red Wi-Fi de invitados,Redes y Conectividad
+161,Corte total de internet en la oficina de bienestar estudiantil,Redes y Conectividad
+162,El firewall de red está bloqueando la conexión al servicio API,Redes y Conectividad
+163,Latencia muy elevada y microcortes en la red cableada del taller,Redes y Conectividad
+164,El conector modular de pared RJ45 está dañado y no da señal,Redes y Conectividad
+165,No hay acceso a internet en las máquinas de biblioteca,Redes y Conectividad
+166,Error de resolución de nombres DNS en todos los equipos del aula,Redes y Conectividad
+167,Solicito configuración de IP fija para la impresora de red,Redes y Conectividad
+168,La señal Wi-Fi muestra intensidad baja y desconexión frecuente,Redes y Conectividad
+169,El cableado estructurado del puesto 14 no tiene continuidad de red,Redes y Conectividad
+170,Sin servicio de internet tras corte eléctrico en el pabellón A,Redes y Conectividad
+171,No puedo hacer ping a la puerta de enlace desde mi estación,Redes y Conectividad
+172,El access point del laboratorio se queda colgado y no asigna IP,Redes y Conectividad
+173,Falla de conectividad en la red LAN de secretaría general,Redes y Conectividad
+174,La conexión Ethernet se queda en identificando red indefinidamente,Redes y Conectividad
+175,Necesito revisar el puerto del switch porque no enciende el LED de enlace,Redes y Conectividad
+176,Problemas de acceso a internet en la oficina de dirección académica,Redes y Conectividad
+177,El Wi-Fi del instituto conecta pero aparece sin internet,Redes y Conectividad
+178,Se requiere ponchado de cable de red UTP para conexión de PC,Redes y Conectividad
+179,Intermitencia severa en el enlace inalámbrico del tercer nivel,Redes y Conectividad
+180,No hay conexión de red local para sincronizar reloj biométrico,Redes y Conectividad
+181,El programa Visual Studio Code se cierra inesperadamente al compilar,Software y Aplicaciones
+182,Necesito instalar XAMPP y MySQL Workbench en las máquinas del taller,Software y Aplicaciones
+183,Microsoft Excel muestra error de licencia activada y no deja editar,Software y Aplicaciones
+184,El navegador Chrome se congela al abrir el sistema académico,Software y Aplicaciones
+185,Falta instalar el controlador de base de datos ODBC en el sistema,Software y Aplicaciones
+186,Error de tiempo de ejecución en la aplicación de biblioteca,Software y Aplicaciones
+187,Solicito instalación de Python 3.11 y librerías científicas en laboratorio,Software y Aplicaciones
+188,Microsoft Word no responde y se cierra al intentar guardar documentos,Software y Aplicaciones
+189,El sistema operativo Windows muestra pantalla azul al abrir AutoCAD,Software y Aplicaciones
+190,Necesito actualizar el antivirus institucional en las PC de oficina,Software y Aplicaciones
+191,El paquete Office pide activación urgente y bloqueó la edición,Software y Aplicaciones
+192,Error de compilación en NetBeans por falta de JDK configurado,Software y Aplicaciones
+193,Solicito instalación de Adobe Acrobat Reader para abrir expedientes PDF,Software y Aplicaciones
+194,El sistema de trámite documentario arroja error 500 al registrar,Software y Aplicaciones
+195,La aplicación de escritorio de contabilidad no abre tras actualización,Software y Aplicaciones
+196,Necesito instalar Git y Composer en las estaciones de desarrollo,Software y Aplicaciones
+197,El navegador Edge muestra error de certificado al entrar a la intranet,Software y Aplicaciones
+198,Falta instalar el driver de impresión en Windows 11 para la multifuncional,Software y Aplicaciones
+199,El programa SPSS arroja error de licencia expirada en el laboratorio,Software y Aplicaciones
+200,Windows se quedó congelado aplicando actualizaciones del sistema,Software y Aplicaciones
+201,Solicito instalación de PostgreSQL y pgAdmin para el curso de datos,Software y Aplicaciones
+202,El reproductor multimedia no tiene códecs para abrir videos de clase,Software y Aplicaciones
+203,Error de librería DLL faltante al ejecutar el software de diseño gráfico,Software y Aplicaciones
+204,Necesito configurar las variables de entorno de Java y PHP en la PC,Software y Aplicaciones
+205,La hoja de cálculo se cierra sola cuando aplico macros o tablas dinámicas,Software y Aplicaciones
+206,El sistema web de notas muestra una pantalla en blanco al cargar,Software y Aplicaciones
+207,Solicito desinstalación de programas innecesarios que lentifican Windows,Software y Aplicaciones
+208,Error de sintaxis o versión incompatible en el entorno local Laragon,Software y Aplicaciones
+209,El cliente de correo Thunderbird no descarga los mensajes nuevos,Software y Aplicaciones
+210,Necesito instalar herramientas de virtualización VirtualBox en el aula,Software y Aplicaciones
+211,El navegador web tiene extensiones maliciosas y abre ventanas emergentes,Software y Aplicaciones
+212,Falla en el servicio de Apache dentro de XAMPP por puerto ocupado,Software y Aplicaciones
+213,Solicito actualización de Google Chrome y Mozilla Firefox en laboratorio,Software y Aplicaciones
+214,El software de edición de video se traba al exportar proyectos,Software y Aplicaciones
+215,Error de base de datos corrupta en el programa local de inventario,Software y Aplicaciones
+216,Necesito activar Windows 11 Pro en una computadora recién formateada,Software y Aplicaciones
+217,La aplicación Zoom se cierra sola al compartir pantalla en clase,Software y Aplicaciones
+218,Falta instalar el paquete de idiomas en español para Microsoft Office,Software y Aplicaciones
+219,El sistema de asistencia biométrica da error de software al exportar Excel,Software y Aplicaciones
+220,Solicito instalación de CorelDRAW y Photoshop en sala de diseño,Software y Aplicaciones
+221,El explorador de archivos de Windows se reinicia constantemente,Software y Aplicaciones
+222,Error en el módulo de generación de reportes PDF del sistema web,Software y Aplicaciones
+223,Necesito configurar el servidor local MySQL para prácticas de alumnos,Software y Aplicaciones
+224,El programa WinRAR o 7-Zip no está instalado para descomprimir archivos,Software y Aplicaciones
+225,Falla al ejecutar scripts en PowerShell por política de ejecución,Software y Aplicaciones
+226,El sistema académico calcula mal el promedio en la interfaz web,Software y Aplicaciones
+227,Solicito formateo y reinstalación limpia del sistema operativo en PC 10,Software y Aplicaciones
+228,Error de memoria insuficiente en la aplicación Java de escritorio,Software y Aplicaciones
+229,El controlador de audio Realtek dejó de funcionar tras actualizar Windows,Software y Aplicaciones
+230,Necesito instalar Postman y Node.js en las computadoras del taller,Software y Aplicaciones
+231,Microsoft PowerPoint no reproduce las animaciones ni audios incrustados,Software y Aplicaciones
+232,El antivirus bloqueó por falso positivo el ejecutable de prácticas,Software y Aplicaciones
+233,Error al exportar constancias en formato Word desde el sistema,Software y Aplicaciones
+234,Solicito reparación de instalación de Office que arroja código de error,Software y Aplicaciones
+235,El servicio de MySQL no inicia en Laragon tras corte de energía,Software y Aplicaciones
+236,La aplicación móvil institucional se cierra al abrir el horario,Software y Aplicaciones
+237,Necesito instalar el driver de tarjeta de video para software 3D,Software y Aplicaciones
+238,Error de codificación de tildes y caracteres en el sistema de reportes,Software y Aplicaciones
+239,El software de simulación de circuitos no abre en Windows 11,Software y Aplicaciones
+240,Solicito actualización del sistema operativo y parches de seguridad,Software y Aplicaciones
